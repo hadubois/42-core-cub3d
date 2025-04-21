@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   check_map.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: aule-bre <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: hadubois <hadubois@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/03/24 15:16:15 by aule-bre          #+#    #+#             */
-/*   Updated: 2025/04/19 11:06:00 by hadubois         ###   ########.fr       */
+/*   Updated: 2025/04/21 12:55:01 by hadubois         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -87,10 +87,11 @@ bool	check_borders(char **map, t_data *data)
 		while (map[i][++j])
 		{
 			if (ft_strrchr("0NSEW", map[i][j]))
-			{
 				if (check_around(map, i, j) == false)
 					return (false);
-			}
+			if ((map[0][j + 1] == 0 || map[0][j + 1] == ' ')
+				&& ft_strrchr("10NSEW", map[1][j + 1]))
+				return (false);
 		}
 		if (j > jmax)
 			jmax = j;
