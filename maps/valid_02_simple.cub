@@ -1,0 +1,13 @@
+NO ./img/wall_brick.xpm
+SO ./img/wall_wood.xpm
+WE ./img/wall_stone_01.xpm
+EA ./img/wall_stone_02.xpm
+
+F 220,100,0
+C 225,30,0
+
+111111111
+100000001
+1000N0001
+100000001
+111111111
